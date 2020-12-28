@@ -5,7 +5,7 @@ Comments section will be displayed below item information. Comments will be disp
 - Item, Pet, User, Review
 
 # Components
-- <Rating />
+- "<Rating />"
 - <Reviews />
 - <Add Review />?
 
