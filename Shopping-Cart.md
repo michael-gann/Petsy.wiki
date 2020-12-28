@@ -6,6 +6,7 @@ Shopping cart will display items that users have added to their shopping cart fr
 
 # Components
 - Item
+- Checkout
 
 # Backend
 - Local Storage - store and retrieve items
