@@ -4,6 +4,12 @@ Comments section will be displayed below item information. Comments will be disp
 # DB Models Needed
 - Item, Pet, User, Review
 
+# Components
+- <Rating />
+- <Reviews />
+- <Add Review />?
+
+
 # Backend
 - GET/POST/PUT/DELETE "/api/items/:id/reviews"
 
