@@ -6,7 +6,7 @@
 
 ### Database Schema 
 
-![Alt Text](https://imgur.com/TpRriT9)
+[Imgur](https://i.imgur.com/TpRriT9.png)
 
 
 ## Backend Routes
