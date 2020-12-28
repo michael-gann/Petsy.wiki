@@ -1,6 +1,6 @@
 
-Models Needed
-Item, Pet, User, Category, Review
+# DB Models Needed
+- Item, Pet, User, Category, Review
 
 # Backend
 - GET/POST/PUT/DELETE "/api/products/:id/reviews"
