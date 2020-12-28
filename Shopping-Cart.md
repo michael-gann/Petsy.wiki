@@ -5,7 +5,7 @@ Shopping cart will display items that users have added to their shopping cart fr
 - Item, Pet, User, Category, Review
 
 # Components
-<Item />
+- Item
 
 # Backend
 - Local Storage - store and retrieve items
