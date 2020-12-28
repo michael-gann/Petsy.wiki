@@ -12,7 +12,6 @@ General layout is Image and information on the left side of the screen and add t
 
 # Frontend
 - Items "/items/:id"
-- 
 
 # Wire Sketch
 TBA
