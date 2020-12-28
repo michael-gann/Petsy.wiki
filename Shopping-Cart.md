@@ -5,4 +5,4 @@
 - GET/PUT/POST/DELETE "/api/users/:id/cartItems"
 
 # Frontend
-Shopping Cart "/users/:id/cart"
+- Shopping Cart "/users/:id/cart"
