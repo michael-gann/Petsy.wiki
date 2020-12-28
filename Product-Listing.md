@@ -9,5 +9,5 @@
 # Frontend
 - Items "/items/:id"
 
-# Wire Sketches
+# Wire Sketch
 TBA
