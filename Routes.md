@@ -9,6 +9,22 @@
 [Imgur](https://i.imgur.com/TpRriT9.png)
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Backend Routes
 
 - GET/PUT/POST "/api/users"
