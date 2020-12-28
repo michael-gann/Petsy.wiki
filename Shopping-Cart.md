@@ -2,7 +2,7 @@
 - Item, Pet, User, Category, Review
 
 # Backend
-- GET/PUT/POST/DELETE "/api/users/:id/cartItems"
+- Local Storage - store and retrieve items
 
 # Frontend
 - Shopping Cart "/users/:id/cart"
