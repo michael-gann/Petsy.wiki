@@ -9,7 +9,7 @@ General layout is Image and information on the left side of the screen and add t
 # Components
 - Item
 - Review
-- Checkout
+- Add to cart
 
 # Backend
 - GET/POST/PUT/DELETE "/api/items/:id/reviews"
